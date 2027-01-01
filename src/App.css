@@ -1,0 +1,14 @@
+.btn-link {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #5e7bbf;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.btn-link:hover {
+  background-color: #5e7bbf;
+}
+
