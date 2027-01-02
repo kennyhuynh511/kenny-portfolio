@@ -9,7 +9,7 @@ import Grad from './assets/memories/MonashGrad.JPG'
 import Portrait from './assets/Portrait.png'
 
 import SwiftCal from './assets/projects/swift-incomecalculator.png'
-import SwiftRec from './assets/projects/swift-recipesapp.png'
+import RougeGame from './assets/projects/java-rougegame.png'
 import ReactRot from './assets/projects/react-rottencountdown.png'
 
 import ColesLogo from './assets/logo/coleslogo.png';
@@ -122,11 +122,11 @@ const PROJECTS = [{
   link: 'https://github.com/kennyhuynh511/income_calculator'
 },
 {
-  photos: SwiftRec,
-  title: 'Recipe App',
-  stacks: ['Swift', 'SwiftUI'],
-  details: 'This project focuses on storing of recipes of food around the world.',
-  link: 'https://github.com/kennyhuynh511/RecipeApp_SWIFT'
+  photos: RougeGame,
+  title: 'Rouge Game',
+  stacks: ['Java', 'Intellij'],
+  details: 'This project focuses on creating a functional roguelike game where users control characters to kill monsters, collect weapons, and discover new maps.',
+  link: 'https://github.com/kennyhuynh511/object-oriented_programming'
 },
 {
   photos: ReactRot,
