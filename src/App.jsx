@@ -4,7 +4,6 @@ import './App.css'
 import Coles from './assets/Memories/Coles.png'
 import Jb from './assets/memories/JB.JPG'
 import Mhp from './assets/memories/MHP.png'
-import Mhp2 from './assets/memories/MHP-Khang.jpg'
 import Grad from './assets/memories/MonashGrad.JPG'
 import Portrait from './assets/Portrait.png'
 
@@ -42,7 +41,7 @@ const PAGES = [
   { label: 'Home', href: '#home' },
   { label: 'About me', href: '#about' },
   { label: 'Projects', href: '#projects' },
-  { label: 'My Skills', href: '#skills' },
+  { label: 'Competencies', href: '#competencies' },
   { label: 'Moments of Life', href: '#moments' },
 ];
 
@@ -50,8 +49,7 @@ const MEMORY = [
   { src: Grad, alt: 'A chrome sculpture', title: 'Monash Graduation' },
   { src: Coles, alt: 'A chrome sculpture', title: 'Coles Experiences' },
   { src: Jb, alt: 'A chrome sculpture', title: 'First day at JB Hi-Fi' },
-  { src: Mhp, alt: 'A chrome sculpture', title: 'First year at Monash Human Power' },
-  { src: Mhp2, alt: 'A chrome sculpture', title: 'Monash Human Power' }
+  { src: Mhp, alt: 'A chrome sculpture', title: 'First year at Monash Human Power' }
 ];
 const STACK = [
   Python,
@@ -125,7 +123,7 @@ const PROJECTS = [{
   photos: RougeGame,
   title: 'Rouge Game',
   stacks: ['Java', 'Intellij'],
-  details: 'This project focuses on creating a functional roguelike game where users control characters to kill monsters, collect weapons, and discover new maps.',
+  details: 'This project focuses on creating a roguelike game.',
   link: 'https://github.com/kennyhuynh511/object-oriented_programming'
 },
 {
@@ -138,12 +136,8 @@ const PROJECTS = [{
 ]
 
 const SKILLS = [
-  "Communication",
-  "Teamwork",
-  "Debugging",
-  "Problem Solving",
-  "Attention to Detail",
-  "Agile methodologies",
+  "Teamwork", "Communication", "Documentation", "Problem Solving", "Research", "Attention to detail", "Debugging", "Agile Methodology", "Scrum", "Object-Oriented Programming"
+
 
 ]
 
@@ -270,7 +264,7 @@ function App() {
           {/* NAV BAR */}
           <nav
             aria-label="Main navigation"
-            className="w-[600px] h-[30px] rounded-3xl border border-white/10 bg-neutral-900/75 p-5 backdrop-blur-md md:max-w-[590px] flex items-center justify-between gap-6 text-sm"
+            className="w-[auto] h-[30px] rounded-3xl border border-white/10 bg-neutral-900/75 p-5 backdrop-blur-md md:max-w-[auto] flex items-center justify-between gap-6 text-sm"
           >
             {PAGES.map((item) => {
               const isActive = activeHref === item.href;
@@ -281,8 +275,8 @@ function App() {
                   onClick={(e) => handleClick(e, item.href)}
                   aria-current={isActive ? "location" : undefined}
                   className={`rounded-full px-2 py-1 whitespace-nowrap transition-all duration-200 ${isActive
-                      ? "bg-[#5e7bbf] font-medium text-white shadow-sm"
-                      : "text-neutral-400 hover:bg-white/5 hover:text-white"
+                    ? "bg-[#5e7bbf] font-medium text-white shadow-sm"
+                    : "text-neutral-400 hover:bg-white/5 hover:text-white"
                     }`}
                 >
                   {item.label}
@@ -458,11 +452,11 @@ function App() {
 
         {/* Screen 4: TechStack */}
         <div
-          id="skills"
+          id="competencies"
           className="flex min-h-screen w-full flex-col items-center justify-center gap-8 px-4 py-16 sm:px-8 md:justify-between md:pt-28 md:pb-16"
         >
           <h1 className="m-0 text-center text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">
-            What I can do
+            Competencies
           </h1>
 
           <div className="grid w-full grid-cols-1 items-center gap-8 md:my-auto md:grid-cols-2 md:gap-10">
